@@ -15,7 +15,7 @@
 * оповещайте пользователя об изменениях self-signed сертификатов.
 
 ### Смотрите также
-- авторизация на основе токенов: https://futurestud.io/tutorials/retrofit-token-authentication-on-android
+- авторизация на основе токенов (на примере Retrofit, Java): https://futurestud.io/tutorials/retrofit-token-authentication-on-android
 
 ### Авторизация
 Для доступа к большинству путей, получения информации об объектах системы и отправке команд необходимо предварительно 
