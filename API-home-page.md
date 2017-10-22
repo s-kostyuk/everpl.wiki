@@ -1,4 +1,4 @@
-# FIXME: Переписать на нормальный язык
+# MOVED: http://everpl.readthedocs.io/en/latest/api/rest_api.html
 
 ### Пути
 * `/` - список всех доступных путей
