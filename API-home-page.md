@@ -1,4 +1,4 @@
-# MOVED: http://everpl.readthedocs.io/en/latest/api/rest_api.html
+# MOVED: https://everpl.readthedocs.io/en/latest/api/rest_api.html
 
 ### Пути
 * `/` - список всех доступных путей
